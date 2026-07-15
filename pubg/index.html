@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PUBG Mobile x Santa - Earn Rewards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; height: 100dvh; overflow: hidden; }
+  body { font-family: 'Manrope', system-ui, sans-serif; -webkit-font-smoothing: antialiased; background: #0B0E14; color: #fff; }
+  a, button { text-decoration: none; color: inherit; }
+</style>
+</head>
+<body>
+
+  <div style="position:relative; height:100vh; height:100dvh; width:100%; overflow:hidden; font-family:'Manrope',sans-serif; color:#fff;">
+
+    <!-- creative bg -->
+    <img src="/pubg/pubg-bg.jpg" alt="PUBG Mobile × Santa" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center; z-index:0;">
+    <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(11,14,20,.45) 0%, rgba(11,14,20,.2) 32%, rgba(11,14,20,.8) 74%, #0B0E14 100%); z-index:1;"></div>
+
+    <!-- content -->
+    <div style="position:relative; z-index:2; height:100%; display:flex; flex-direction:column; padding:clamp(18px,4.5vh,32px) clamp(20px,7vw,56px) clamp(20px,4vh,40px);">
+
+      <!-- co-brand -->
+      <div style="display:flex; align-items:center; gap:12px; margin-bottom:auto;">
+        <span style="font-family:'Oswald',sans-serif; font-weight:700; font-size:clamp(20px,5vw,28px); letter-spacing:.02em; color:#F2A900;">PUBG <span style="color:#fff;">MOBILE</span></span>
+        <span style="color:#7c8493; font-size:15px;">×</span>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <img src="/pubg/santa-logo.png" alt="Santa" style="width:clamp(24px,4.4vw,30px); height:clamp(24px,4.4vw,30px); object-fit:contain; display:block;">
+          <span style="font-weight:800; font-size:clamp(18px,4.2vw,26px); letter-spacing:-.02em;">Santa</span>
+        </div>
+      </div>
+
+      <!-- hero copy -->
+      <div style="max-width:640px;">
+        <div style="display:inline-flex; align-items:center; gap:0; background:rgba(0,0,0,.4); backdrop-filter:blur(4px); border:1px solid rgba(242,169,0,.5); border-radius:999px; padding:5px 6px 5px 16px; margin-bottom:clamp(12px,2vh,18px);">
+          <span style="color:#ffd98a; font-weight:700; font-size:clamp(11px,3vw,13px); letter-spacing:.09em;">FREE INSTALL · US</span>
+          <span style="background:#22E06B; color:#062915; font-weight:800; font-size:clamp(11px,3vw,13px); letter-spacing:.04em; padding:6px 12px; border-radius:999px; margin-left:10px;">+ REWARDS</span>
+        </div>
+        <h1 style="font-family:'Oswald',sans-serif; font-weight:700; font-size:clamp(34px,7vh,60px); line-height:1.0; margin:0 0 clamp(10px,1.6vh,16px); text-transform:uppercase; text-shadow:0 4px 24px rgba(0,0,0,.55);">Drop in. Register.<br><span style="color:#F2A900;">Earn rewards.</span></h1>
+        <p style="font-size:clamp(15px,2.2vh,20px); line-height:1.4; color:#d3d8e0; font-weight:500; margin:0; max-width:480px; text-shadow:0 2px 12px rgba(0,0,0,.65);">Install PUBG Mobile, complete a quick registration, and pick up your <span style="color:#F2A900; font-weight:700;">Santa reward points</span>.</p>
+      </div>
+
+      <!-- compact steps -->
+      <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:clamp(16px,2.6vh,24px);">
+        <div style="flex:1 1 0; min-width:96px; background:rgba(18,22,31,.72); backdrop-filter:blur(4px); border:1px solid #232a36; border-radius:14px; padding:clamp(11px,1.6vh,15px) 14px;"><div style="color:#F2A900; font-family:'Oswald',sans-serif; font-weight:700; font-size:15px;">1 · Install</div><div style="color:#98a1b0; font-weight:500; font-size:12.5px; margin-top:2px;">from Play Store</div></div>
+        <div style="flex:1 1 0; min-width:96px; background:rgba(18,22,31,.72); backdrop-filter:blur(4px); border:1px solid #232a36; border-radius:14px; padding:clamp(11px,1.6vh,15px) 14px;"><div style="color:#F2A900; font-family:'Oswald',sans-serif; font-weight:700; font-size:15px;">2 · Register</div><div style="color:#98a1b0; font-weight:500; font-size:12.5px; margin-top:2px;">verify phone/email</div></div>
+        <div style="flex:1 1 0; min-width:96px; background:rgba(18,22,31,.72); backdrop-filter:blur(4px); border:1px solid #232a36; border-radius:14px; padding:clamp(11px,1.6vh,15px) 14px;"><div style="color:#22E06B; font-family:'Oswald',sans-serif; font-weight:700; font-size:15px;">3 · Earn</div><div style="color:#98a1b0; font-weight:500; font-size:12.5px; margin-top:2px;">Santa points</div></div>
+      </div>
+
+      <!-- CTA -->
+      <div style="margin-top:clamp(16px,2.6vh,24px);">
+        <button type="button" onclick="goToOffer()" style="width:100%; border:none; cursor:pointer; font-family:'Oswald',sans-serif; display:flex; align-items:center; justify-content:center; gap:12px; background:linear-gradient(180deg,#FFC02E,#F2A900); color:#0B0E14; font-weight:700; text-transform:uppercase; letter-spacing:.02em; font-size:clamp(18px,2.6vh,23px); padding:clamp(16px,2.3vh,21px); border-radius:16px; box-shadow:0 16px 36px rgba(242,169,0,.32);">Install PUBG Mobile →</button>
+        <div style="text-align:center; margin-top:10px; color:#8b93a2; font-weight:500; font-size:11.5px; line-height:1.45;">Free to install · Google Play (US) · New users only. PUBG Mobile is a trademark of KRAFTON, Inc. Reward points issued by Santa.</div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    async function goToOffer() {
+      const userID = (await window.santa?.getClid?.()) ?? "santa";
+
+      const adjustUrl = `https://app.adjust.com/22mms47s?click_id=${encodeURIComponent(userID)}&campaign=SB&publisher_id=12&install_callback=${encodeURIComponent("https://px.santapixels.com/postback/?ad_type=offerwall&status=1&provider=pantech&currencyname={currency}&revenue={revenue_usd}&offerid=987&offername=PUBG&clid={clickid}&transactionid={sk_transaction_id}")}`;
+
+      const url = `https://px.santapixels.com/click?ad_type=offerwall&provider=pantech&clid=${encodeURIComponent(userID)}&offerid=987&offername=PUBG&redir_url=${encodeURIComponent(adjustUrl)}`;
+
+      window.location.href = url;
+    }
+  </script>
+
+</body>
+</html>
