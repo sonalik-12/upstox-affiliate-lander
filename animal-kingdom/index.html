@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animal Kingdom x Santa - Earn Rewards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; height: 100dvh; overflow: hidden; }
+  body { font-family: 'Manrope', system-ui, sans-serif; -webkit-font-smoothing: antialiased; background: #120C06; }
+  a, button { text-decoration: none; color: inherit; }
+  @keyframes floatCoin { 0%{ transform:translateY(0) rotate(var(--r,0deg)); } 50%{ transform:translateY(-16px) rotate(var(--r,0deg)); } 100%{ transform:translateY(0) rotate(var(--r,0deg)); } }
+</style>
+</head>
+<body>
+
+  <div style="position:relative; height:100vh; height:100dvh; width:100%; overflow:hidden; font-family:'Manrope',sans-serif; color:#fff; background:radial-gradient(130% 80% at 100% -10%, #3A2408 0%, #1E1307 46%, #120C06 100%);">
+
+    <!-- floating coins -->
+    <div style="position:absolute; inset:0; z-index:1; pointer-events:none; overflow:hidden;">
+      <img src="/animal-kingdom/coinA.webp" alt="" style="position:absolute; top:8%; left:6%; width:clamp(52px,15vw,88px); --r:-14deg; opacity:.92; filter:drop-shadow(0 10px 20px rgba(0,0,0,.4)); animation:floatCoin 6s ease-in-out infinite;">
+      <img src="/animal-kingdom/coinB.webp" alt="" style="position:absolute; top:16%; right:8%; width:clamp(46px,13vw,74px); --r:18deg; opacity:.85; filter:drop-shadow(0 10px 20px rgba(0,0,0,.4)); animation:floatCoin 7.5s ease-in-out infinite; animation-delay:-2s;">
+      <img src="/animal-kingdom/coin-md2.webp" alt="" style="position:absolute; top:40%; left:2%; width:clamp(34px,9vw,52px); --r:8deg; opacity:.7; filter:drop-shadow(0 8px 16px rgba(0,0,0,.4)); animation:floatCoin 8s ease-in-out infinite; animation-delay:-4s;">
+      <img src="/animal-kingdom/coinA.webp" alt="" style="position:absolute; top:52%; right:5%; width:clamp(38px,10vw,58px); --r:-22deg; opacity:.6; filter:drop-shadow(0 8px 16px rgba(0,0,0,.4)); animation:floatCoin 6.8s ease-in-out infinite; animation-delay:-1s;">
+      <img src="/animal-kingdom/coinB.webp" alt="" style="position:absolute; top:28%; left:44%; width:clamp(26px,7vw,40px); --r:14deg; opacity:.5; filter:drop-shadow(0 6px 12px rgba(0,0,0,.4)); animation:floatCoin 9s ease-in-out infinite; animation-delay:-3s;">
+    </div>
+
+    <!-- content -->
+    <div style="position:relative; z-index:2; height:100%; display:flex; flex-direction:column; justify-content:space-between; padding:clamp(18px,4.5vh,32px) clamp(20px,7vw,56px) clamp(20px,4vh,40px);">
+
+      <!-- co-brand lockup -->
+      <div style="display:flex; align-items:center; gap:12px;">
+        <img src="/animal-kingdom/animal-run-logo.webp" alt="Animal Run" style="width:clamp(30px,5.4vw,38px); height:clamp(30px,5.4vw,38px); object-fit:contain; border-radius:9px; display:block;">
+        <span style="font-family:'Baloo 2',sans-serif; font-weight:800; font-size:clamp(19px,4.8vw,27px); letter-spacing:-.01em; line-height:1;">Animal <span style="color:#F5B324;">Run</span></span>
+        <span style="color:#8a7a5f; font-size:15px;">×</span>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <img src="/animal-kingdom/santa-logo.png" alt="Santa" style="width:clamp(24px,4.4vw,30px); height:clamp(24px,4.4vw,30px); object-fit:contain; display:block;">
+          <span style="font-weight:800; font-size:clamp(18px,4.2vw,26px); letter-spacing:-.02em;">Santa</span>
+        </div>
+      </div>
+
+      <!-- hero copy -->
+      <div style="max-width:660px;">
+        <h1 style="font-family:'Baloo 2',sans-serif; font-weight:800; font-size:clamp(34px,7.2vh,62px); line-height:1.02; margin:0 0 clamp(10px,1.6vh,16px); text-shadow:0 4px 24px rgba(0,0,0,.55);">Raid islands.<br><span style="color:#F5B324;">Stack real rewards.</span></h1>
+        <p style="font-size:clamp(15px,2.2vh,20px); line-height:1.4; color:#d8cdb8; font-weight:500; margin:0 0 clamp(14px,2.2vh,20px); max-width:500px; text-shadow:0 2px 12px rgba(0,0,0,.65);">Install Animal Kingdom: Coin Raid, hit island milestones, and cash out <span style="color:#F5B324; font-weight:700;">Santa reward points</span> as you play.</p>
+        <div style="display:inline-flex; align-items:center; gap:0; background:rgba(0,0,0,.4); backdrop-filter:blur(4px); border:1px solid rgba(245,179,36,.5); border-radius:999px; padding:5px 6px 5px 16px;">
+          <span style="color:#ffdb8f; font-weight:700; font-size:clamp(11px,3vw,13px); letter-spacing:.09em;">FREE INSTALL · NEW PLAYERS</span>
+          <span style="background:#22E06B; color:#062915; font-weight:800; font-size:clamp(11px,3vw,13px); letter-spacing:.04em; padding:6px 12px; border-radius:999px; margin-left:10px;">EARN UP TO $254.61</span>
+        </div>
+      </div>
+
+      <!-- reward tier chips -->
+      <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:clamp(14px,2.2vh,20px);">
+        <div style="flex:1 1 0; min-width:104px; background:rgba(28,20,10,.72); backdrop-filter:blur(4px); border:1px solid #3a2c17; border-radius:14px; padding:clamp(11px,1.6vh,15px) 14px;"><div style="color:#22E06B; font-family:'Baloo 2',sans-serif; font-weight:800; font-size:17px;">$0.05</div><div style="color:#b0a488; font-weight:500; font-size:12.5px; margin-top:2px;">Reach Island 3</div></div>
+        <div style="flex:1 1 0; min-width:104px; background:rgba(28,20,10,.72); backdrop-filter:blur(4px); border:1px solid #3a2c17; border-radius:14px; padding:clamp(11px,1.6vh,15px) 14px;"><div style="color:#22E06B; font-family:'Baloo 2',sans-serif; font-weight:800; font-size:17px;">$35.00</div><div style="color:#b0a488; font-weight:500; font-size:12.5px; margin-top:2px;">Island 600 · 20 days</div></div>
+        <div style="flex:1 1 0; min-width:104px; background:rgba(28,20,10,.72); backdrop-filter:blur(4px); border:1px solid #3a2c17; border-radius:14px; padding:clamp(11px,1.6vh,15px) 14px;"><div style="color:#22E06B; font-family:'Baloo 2',sans-serif; font-weight:800; font-size:17px;">$60.00</div><div style="color:#b0a488; font-weight:500; font-size:12.5px; margin-top:2px;">Reach Island 1000</div></div>
+      </div>
+
+      <!-- CTA -->
+      <div style="margin-top:clamp(16px,2.6vh,24px);">
+        <button type="button" onclick="goToOffer()" style="width:100%; border:none; cursor:pointer; font-family:'Baloo 2',sans-serif; display:flex; align-items:center; justify-content:center; gap:12px; background:linear-gradient(180deg,#FFC93C,#F5A700); color:#241606; font-weight:800; letter-spacing:.01em; font-size:clamp(18px,2.6vh,23px); padding:clamp(16px,2.3vh,21px); border-radius:16px; box-shadow:0 16px 36px rgba(245,167,0,.34);">Install &amp; start earning →</button>
+        <div style="text-align:center; margin-top:10px; color:#a1957c; font-weight:500; font-size:11.5px; line-height:1.45;">Free to install · New players only · complete goals within 90 days. Animal Kingdom: Coin Raid is a trademark of its respective owner. Reward points issued by Santa.</div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    async function goToOffer() {
+      const userID = (await window.santa.getClid()) ?? "santa";
+
+      const clickUrl = `https://px.santapixels.com/click?ad_type=offerwall&provider=revu&clid=${encodeURIComponent(userID)}&offerid=63035&estimatedpayout=254.61&category=${encodeURIComponent("Mobile Apps")}&redir_url=${encodeURIComponent(`publishers.revenueuniverse.com/click.php?affiliate=8085&campaign=63035&sid=SFB_805___&app=805&sid2=${userID}&sid5=offerwall`)}`;
+
+      window.location.href = clickUrl;
+    }
+  </script>
+
+</body>
+</html>
